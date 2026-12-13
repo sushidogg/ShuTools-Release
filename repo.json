@@ -1,0 +1,37 @@
+[
+  {
+    "Author": "sushidogg",
+    "Name": "ShuTools",
+    "InternalName": "RetainerHub",
+    "AssemblyVersion": "2.18.0.0",
+    "Description": "All-in-one tools: ventures, market listing and undercutting (AetherMarket built in), gil and income tracking, squadron missions, Free Company chest history, housing lottery and furnishing placement, and a full giveaway host with a donation pool. /shu to open.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "retainer",
+      "venture",
+      "market board",
+      "gil",
+      "free company",
+      "housing",
+      "giveaway",
+      "squadron"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Retainers, market, FC, housing and giveaways, all in one window.",
+    "AcceptsFeedback": true,
+    "RepoUrl": "https://github.com/sushidogg/ShuTools-Release",
+    "IconUrl": "https://raw.githubusercontent.com/sushidogg/ShuTools-Release/main/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/sushidogg/ShuTools-Release/main/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/sushidogg/ShuTools-Release/main/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/sushidogg/ShuTools-Release/main/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "LastUpdate": 1797201258,
+    "Changelog": "Copy for Discord, FC chest gil donations, bound items kept out of the pool, Export/Import giveaway history."
+  }
+]
