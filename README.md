@@ -1,6 +1,6 @@
-# ShuTools
+# SushiTools
 
-A Dalamud plugin for FINAL FANTASY XIV. Open it with `/shu`.
+*Everything but chopsticks.* A Dalamud plugin for FINAL FANTASY XIV. Open it with `/sushi`.
 
 ## Install
 
@@ -8,10 +8,10 @@ A Dalamud plugin for FINAL FANTASY XIV. Open it with `/shu`.
 2. Under **Custom Plugin Repositories**, paste this link, tick **Enabled**, and click **Save**:
 
    ```
-   https://raw.githubusercontent.com/sushidogg/ShuTools-Release/main/repo.json
+   https://raw.githubusercontent.com/sushidogg/SushiTools-Release/main/repo.json
    ```
-3. Type `/xlplugins`, search for **ShuTools**, and click **Install**.
+3. Type `/xlplugins`, search for **SushiTools**, and click **Install**.
 
 Updates arrive in `/xlplugins` like any other plugin.
 
-Includes [AetherMarket](https://github.com/Seruthei/AetherMarket) by Seruthei (MIT licence).
+Includes [AetherMarket](https://github.com/Seruthei/AetherMarket) by Seruthei (MIT licence), and the Righteous font by Astigmatic (SIL Open Font License).
