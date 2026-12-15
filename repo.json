@@ -3,7 +3,7 @@
     "Author": "sushidogg",
     "Name": "SushiTools",
     "InternalName": "RetainerHub",
-    "AssemblyVersion": "2.20.0.0",
+    "AssemblyVersion": "2.21.0.0",
     "Description": "All-in-one tools: ventures, market listing and undercutting (AetherMarket built in), gil and income tracking, squadron missions, Free Company chest history, housing lottery and furnishing placement, and a full giveaway host with a donation pool. /sushi to open.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -31,7 +31,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1797304105,
-    "Changelog": "Wheel stand: one-button refill (takes out primed wheels, puts in grade 3), a 70-hour timer, and a refill after AutoRetainer. Free Company page: big icon tiles, follows the character you're on, wheel stand and recruit list kept per FC, weekly action schedules restored. Collections: Triple Triad cards, emotes, fashion accessories, hairstyles, facewear, bardings and framer's kits, plus orchestrion genres. New banners (Sushi bar, Kugane sunset), falling sushi, and decorations for in-game events. Tidier giveaway donation pool. Dump furnishings to floor."
+    "LastUpdate": 1797342253,
+    "Changelog": "New Orchestrify tab: a music player for your orchestrion rolls with playlists, shuffle, back/next, volume and recently played. Music here: shows what's playing in your zone (or the orchestrion in a house) with real song names, and can replace zone songs with ones you pick. Collections: 7 new collections (Triple Triad cards, emotes, fashion accessories, hairstyles, facewear, bardings, framer's kits). Home: company actions and wheel stand rings, a Go button and bids on the housing card, gil ring now counts to your next billion. Free Company: company credits (and a total for all your FCs), icon tiles, per-FC data. Split can run before AetherMarket lists from your bags. Your own GC delivery route. Tidier text wrapping on several pages."
   }
 ]
