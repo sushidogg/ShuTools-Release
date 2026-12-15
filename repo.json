@@ -3,7 +3,7 @@
     "Author": "sushidogg",
     "Name": "SushiTools",
     "InternalName": "RetainerHub",
-    "AssemblyVersion": "2.21.1.0",
+    "AssemblyVersion": "2.21.2.0",
     "Description": "All-in-one tools: ventures, market listing and undercutting (AetherMarket built in), gil and income tracking, squadron missions, Free Company chest history, housing lottery and furnishing placement, and a full giveaway host with a donation pool. /sushi to open.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -31,7 +31,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1797344653,
-    "Changelog": "Home now greets you with a sushi joke. Removed a leftover test button from the Wheel stand page."
+    "LastUpdate": 1797360976,
+    "Changelog": "Giveaway: settings in pages with a search box; Closest to (a number) mode; shows who hasn't rolled; prizes not on your character are greyed out and skipped; Discord post lists every prize (split if long, compact lines); load saved pools; donate as the FC; celebration sounds; collected message % chance; jackpot winner line. Multiple accounts: a giveaway only runs on the account that started it, others can auto-roll and emote at the winner; fixed watching accounts handing over prizes and alts' winnings going back into the pool. Prize rows: theme colour, glint, gift boxes and bigger icons. Event decorations in the sidebar. Sharper Free Company icons."
   }
 ]
