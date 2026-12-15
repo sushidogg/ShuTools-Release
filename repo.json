@@ -3,7 +3,7 @@
     "Author": "sushidogg",
     "Name": "SushiTools",
     "InternalName": "RetainerHub",
-    "AssemblyVersion": "2.19.0.0",
+    "AssemblyVersion": "2.20.0.0",
     "Description": "All-in-one tools: ventures, market listing and undercutting (AetherMarket built in), gil and income tracking, squadron missions, Free Company chest history, housing lottery and furnishing placement, and a full giveaway host with a donation pool. /sushi to open.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -31,7 +31,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1797278905,
-    "Changelog": "New name and look: SushiTools (/sushi). Collections page (orchestrion, mounts, minions with where to get them), Bank with FC chest gil, drag-and-drop sidebar, GC turn-in after Muster, giveaway pool per free company, and squadron fixes."
+    "LastUpdate": 1797304105,
+    "Changelog": "Wheel stand: one-button refill (takes out primed wheels, puts in grade 3), a 70-hour timer, and a refill after AutoRetainer. Free Company page: big icon tiles, follows the character you're on, wheel stand and recruit list kept per FC, weekly action schedules restored. Collections: Triple Triad cards, emotes, fashion accessories, hairstyles, facewear, bardings and framer's kits, plus orchestrion genres. New banners (Sushi bar, Kugane sunset), falling sushi, and decorations for in-game events. Tidier giveaway donation pool. Dump furnishings to floor."
   }
 ]
