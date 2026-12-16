@@ -3,7 +3,7 @@
     "Author": "sushidogg",
     "Name": "SushiTools",
     "InternalName": "RetainerHub",
-    "AssemblyVersion": "2.21.2.0",
+    "AssemblyVersion": "2.21.3.0",
     "Description": "All-in-one tools: ventures, market listing and undercutting (AetherMarket built in), gil and income tracking, squadron missions, Free Company chest history, housing lottery and furnishing placement, and a full giveaway host with a donation pool. /sushi to open.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -31,7 +31,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1797360976,
-    "Changelog": "Giveaway: settings in pages with a search box; Closest to (a number) mode; shows who hasn't rolled; prizes not on your character are greyed out and skipped; Discord post lists every prize (split if long, compact lines); load saved pools; donate as the FC; celebration sounds; collected message % chance; jackpot winner line. Multiple accounts: a giveaway only runs on the account that started it, others can auto-roll and emote at the winner; fixed watching accounts handing over prizes and alts' winnings going back into the pool. Prize rows: theme colour, glint, gift boxes and bigger icons. Event decorations in the sidebar. Sharper Free Company icons."
+    "LastUpdate": 1797453302,
+    "Changelog": "2.21.3\n- New Tells tab: every /tell you send and receive, per character, shared across your accounts.\n- Orchestrify playlists can be shared across all your accounts.\n- Free Company chest: read the whole History in one click; deposits/withdrawals column per member.\n- Recruit: list of everyone you've asked; right-click a name in chat for 'Recruit: invite only'.\n- Squadron: rank badges beside each name; PSA Only button per Captain (click to toggle); 'Complete' clears if a priority mission failed.\n- Squadron: waits for the daily training reset (hourglass in the row) instead of walking to the board; closes the board when done; fixes for talk/training hangs and 'unable to see target'.\n- Grand Company aetheryte tickets are used for Muster, Barracks, Turn in and Dungeons (toggle in Squadron settings).\n- Turn in works on any of your characters (logs in first). New /sushi deliver.\n- Rotating sushi jokes under the SushiTools name; bigger, sharp greeting."
   }
 ]
