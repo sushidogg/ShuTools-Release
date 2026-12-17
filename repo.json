@@ -3,7 +3,7 @@
     "Author": "sushidogg",
     "Name": "SushiTools",
     "InternalName": "RetainerHub",
-    "AssemblyVersion": "2.21.3.0",
+    "AssemblyVersion": "2.21.4.0",
     "Description": "All-in-one tools: ventures, market listing and undercutting (AetherMarket built in), gil and income tracking, squadron missions, Free Company chest history, housing lottery and furnishing placement, and a full giveaway host with a donation pool. /sushi to open.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -31,7 +31,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1797453302,
-    "Changelog": "2.21.3\n- New Tells tab: every /tell you send and receive, per character, shared across your accounts.\n- Orchestrify playlists can be shared across all your accounts.\n- Free Company chest: read the whole History in one click; deposits/withdrawals column per member.\n- Recruit: list of everyone you've asked; right-click a name in chat for 'Recruit: invite only'.\n- Squadron: rank badges beside each name; PSA Only button per Captain (click to toggle); 'Complete' clears if a priority mission failed.\n- Squadron: waits for the daily training reset (hourglass in the row) instead of walking to the board; closes the board when done; fixes for talk/training hangs and 'unable to see target'.\n- Grand Company aetheryte tickets are used for Muster, Barracks, Turn in and Dungeons (toggle in Squadron settings).\n- Turn in works on any of your characters (logs in first). New /sushi deliver.\n- Rotating sushi jokes under the SushiTools name; bigger, sharp greeting."
+    "LastUpdate": 1797521984,
+    "Changelog": "2.21.4\n- New Achievements page (Collections): every achievement per character, tiers grouped, real running totals.\n- Housing lottery entries are shared across all your accounts.\n- Squadron: SushiTools takes its own barracks turn when AutoRetainer sits idle on a character.\n- Giveaway: rolls and the timer start when the GO message goes out; rolls before GO don't count.\n- Giveaway: {donornames} (biggest donors first, FC name left out) and {fc} fill-ins; new default instructions.\n- Giveaway: Read instructions and prize hand-off buttons moved to the top; Emotes have their own settings page.\n- Giveaway: announcements and celebration sounds on by default for new setups; Discord prizes use gift emoji.\n- Free Company: no more restock trips when the action stock is already full.\n- More FFXIV jokes under the SushiTools name."
   }
 ]
