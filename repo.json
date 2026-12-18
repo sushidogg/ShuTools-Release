@@ -3,7 +3,7 @@
     "Author": "sushidogg",
     "Name": "SushiTools",
     "InternalName": "RetainerHub",
-    "AssemblyVersion": "2.21.4.0",
+    "AssemblyVersion": "2.21.5.0",
     "Description": "All-in-one tools: ventures, market listing and undercutting (AetherMarket built in), gil and income tracking, squadron missions, Free Company chest history, housing lottery and furnishing placement, and a full giveaway host with a donation pool. /sushi to open.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -31,7 +31,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1797521984,
-    "Changelog": "2.21.4\n- New Achievements page (Collections): every achievement per character, tiers grouped, real running totals.\n- Housing lottery entries are shared across all your accounts.\n- Squadron: SushiTools takes its own barracks turn when AutoRetainer sits idle on a character.\n- Giveaway: rolls and the timer start when the GO message goes out; rolls before GO don't count.\n- Giveaway: {donornames} (biggest donors first, FC name left out) and {fc} fill-ins; new default instructions.\n- Giveaway: Read instructions and prize hand-off buttons moved to the top; Emotes have their own settings page.\n- Giveaway: announcements and celebration sounds on by default for new setups; Discord prizes use gift emoji.\n- Free Company: no more restock trips when the action stock is already full.\n- More FFXIV jokes under the SushiTools name."
+    "LastUpdate": 1797607355,
+    "Changelog": "2.21.5\n- House orchestrion: fill the house playlist from your Orchestrify list (drag to set the order, Play or Shuffle after); Have column on playlists.\n- Housing: big entries/results countdown clock; button that logs in, travels, walks to the placard and checks your lottery result; plot count for the world you're on; furnishing tool moved to the bottom.\n- Giveaway: emotes while instructions are read, per-box random or in-order emotes, big next-round countdown bar.\n- Squadron/idle turns also do finished training, the wheel stand and FC restock, then go back to the bell.\n- Fixes: wheel stand refills after removing wheels; no FC restock trips when stock is full; stray market Search Results windows close.\n- Look: soft moving background, theme-coloured title bar when minimized, 'Account-wide' wording, fewer Settings toggles."
   }
 ]
