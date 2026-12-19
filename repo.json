@@ -3,7 +3,7 @@
     "Author": "sushidogg",
     "Name": "SushiTools",
     "InternalName": "RetainerHub",
-    "AssemblyVersion": "2.21.6.0",
+    "AssemblyVersion": "2.22.0.0",
     "Description": "All-in-one tools: ventures, market listing and undercutting (AetherMarket built in), gil and income tracking, squadron missions, Free Company chest history, housing lottery and furnishing placement, and a full giveaway host with a donation pool. /sushi to open.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -31,7 +31,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1797614782,
-    "Changelog": "2.21.6\n- Giveaway: big PAUSE / RESUME button that freezes the round timer, countdown, queued lines and emotes, and the next-round timer.\n- Support: a glowing 'Support' coffee mug in the sidebar and a card at the top of Settings, opening ko-fi.com/SushiTools.\n- Fixes: after an idle turn that ends in the company workshop, your character goes back to a bell; the open-round screen shows the pause button too."
+    "LastUpdate": 1797694271,
+    "Changelog": "2.22.0\n- Housing: Save this layout saves any house or apartment you're in as a ReMakePlace layout (furnishings, dyes, walls, floors, lights, interior style, walls on blank partitions), with a shopping list and an Interior Market Value from Universalis. Pick the folder; it's remembered.\n- Friends code (Settings): unlocks Save this layout and the Market's undercutting, auto listing and Flags. Shows a PREMIUM badge.\n- Market: 'Check prices' with a clearer summary.\n- Giveaway: 'Trades go to pool' per character and 'Chest gil goes to pool' per FC, both on the main page. Auto-roll line also shows in the cog's settings.\n- Fix: Housing cards no longer fall off the bottom of the page."
   }
 ]
